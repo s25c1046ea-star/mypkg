@@ -14,3 +14,5 @@
 </export>
 </package>
 
+<exec_depend>ros2launch</exec_depend>
+<exec_depend>launch_ros</exec_depend>
